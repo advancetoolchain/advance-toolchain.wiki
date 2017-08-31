@@ -58,6 +58,11 @@
   <li>POWER8 Crypto Operations enablement</li>
   <li>POWER8 Fusion enablement</li>
 </ul>
+<p>Advance Toolchain 11.0 features:</p>
+<ul>
+  <li>Support for big endian (ppc64) and little endian (ppc64le)</li>
+  <li>POWER8 optimized runtime libraries</li>
+</ul>
 <p>Advance Toolchain 10.0 features:</p>
 <ul>
   <li>Support for big endian (ppc64) and little endian (ppc64le)</li>
@@ -115,62 +120,68 @@
 <table border="1" cellpadding="2" style="border-collapse: collapse; text-align: center;">
   <tr>
     <th>&nbsp;</th>
+    <th>Advance Toolchain 11.0 &sup1;</th>
     <th>Advance Toolchain 10.0 &sup1;</th>
     <th>Advance Toolchain 9.0 &sup1;</th>
-    <th>Advance Toolchain 8.0 &sup1;</th>
   </tr>
   <tr>
     <th>Fedora 19</th>
     <td>&nbsp;</td>
+    <td>&nbsp;</td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL7/at9.0">Native &amp; Cross-compiler</a></td>
-    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL7/at8.0">Native &amp; Cross-compiler</a></td>
   </tr>
   <tr>
     <th>Fedora 22&sup2;</th>
+    <td>&nbsp;</td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/Fedora22/at10.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/Fedora22/at9.0">Native &amp; Cross-compiler</a></td>
-    <td>&nbsp;</td>
   </tr>
   <tr>
     <th>RHEL 6</th>
     <td>&nbsp;</td>
+    <td>&nbsp;</td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL6/at9.0">Cross-compiler</a></td>
-    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL6/at8.0">Cross-compiler</a></td>
   </tr>
   <tr>
     <th>RHEL 7</th>
+    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL7/at11.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL7/at10.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL7/at9.0">Native &amp; Cross-compiler</a></td>
-    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/redhat/RHEL7/at8.0">Native &amp; Cross-compiler</a></td>
   </tr>
   <tr>
     <th>SLES 12</th>
+    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/suse/SLES_12/at11.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/suse/SLES_12/at10.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/suse/SLES_12/at9.0">Native &amp; Cross-compiler</a></td>
-    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/suse/SLES_12/at8.0">Native &amp; Cross-compiler</a></td>
   </tr>
   <tr>
     <th>Ubuntu 14.04</th>
+    <td>&nbsp;</td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/trusty/at10.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/trusty/at9.0">Native &amp; Cross-compiler</a></td>
-    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/trusty/at8.0">Native &amp; Cross-compiler</a></td>
   </tr>
   <tr>
     <th>Ubuntu 14.10</th>
     <td>&nbsp;</td>
+    <td>&nbsp;</td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/utopic/at9.0">Native &amp; Cross-compiler</a></td>
-    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/utopic/at8.0">Native &amp; Cross-compiler</a></td>
   </tr>
   <tr>
     <th>Ubuntu 16.04</th>
+    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/xenial/at11.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu/dists/xenial/at10.0">Native &amp; Cross-compiler</a></td>
-    <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
   <tr>
     <th>Debian 8</th>
+    <td>&nbsp;</td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/debian/dists/jessie/at10.0">Native &amp; Cross-compiler</a></td>
     <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/debian/dists/jessie/at9.0">Native &amp; Cross-compiler</a></td>
+  </tr>
+    <tr>
+    <th>Debian 9</th>
+    <td><a href="ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/debian/dists/stretch/at11.0">Native &amp; Cross-compiler</a></td>
+    <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
 </table>
@@ -460,10 +471,11 @@ deb ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu trusty atX.X
       deb ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu <b>xenial</b> atX.X
       deb ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/ubuntu <b>utopic</b> atX.X
 </pre></li>
-<li>When installing on Debian 8 (jessie), point to its respective repository:
+<li>When installing on Debian 8 (jessie) or Debian 9 (stretch), point to its respective repository:
     <blockquote style="margin-left:40px">
       <pre style="font-family:courier new,courier,monospace;">
       deb ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/<b>debian</b> <b>jessie</b> atX.X
+      deb ftp://ftp.unicamp.br/pub/linuxpatch/toolchain/at/<b>debian</b> <b>stretch</b> atX.X
 </pre></li>
 </ul>
 
@@ -563,6 +575,10 @@ sudo apt-get install advance-toolchain-atX.X-cross-ppc64
 
 <li><span style="font-family:courier new,courier,monospace;">advance-toolchain-atX.X-cross-ppc64(le)-mcore-libs</span>
 <p>Provides the libraries for multi-thread development to the cross compiler (ppc64 or ppc64le).</p></li>
+
+<li><span style="font-family:courier new,courier,monospace;">advance-toolchain-atX.X-&lt;package_name&gt;-debuginfo or advance-toolchain-atX.X-&lt;package_name&gt;-dbg</span>
+
+<p>Provides the .debug files that contain the DWARF debuginfo for the files in &lt;package_name&gt;, this is useful to debug and profile the applications built with AT.</p></li>
 </ul>
 
 <p style="font-size: 150%; font-weight: bold;">Important Notes</p>
@@ -673,7 +689,7 @@ MANPATH="/opt/atX.X/share/man:`manpath`" man lsauxv
 <p><b>Warnings</b></p>
 
 <ul>
-<li>On Advance Toolchain 10.0  the compiler defaults to <span style="font-family:courier new,courier,monospace;">-mcpu=power8 -mtune=power8</span></li>
+<li>On Advance Toolchain 10.0 and 11.0 the compiler defaults to <span style="font-family:courier new,courier,monospace;">-mcpu=power8 -mtune=power8</span></li>
 <li>On Advance Toolchain 7.x, 8.0, and 9.0, the compiler defaults to <span style="font-family:courier new,courier,monospace;">-mcpu=power7 -mtune=power8</span></li>
 <li>On Advance Toolchain 6.0, the compiler defaults to <span style="font-family:courier new,courier,monospace;">-mcpu=power6 -mtune=power7</span></li>
 <li>When using <span style="font-family:courier new,courier,monospace;">-mcpu=power7</span>, <b>DO NOT disable Altivec</b> (for example, <span style="font-family:courier new,courier,monospace;">-mno-altivec</span>) <b>without also disabling VSX</b> (for example, <span style="font-family:courier new,courier,monospace;">-mno-vsx</span>). The following combination is illegal:
@@ -861,7 +877,7 @@ LD_DEBUG=all ./mandelbrot
 
 <p><span style="font-family:courier new,courier,monospace;">/opt/atX.X/etc/ld.so.conf</span> already includes <span style="font-family:courier new,courier,monospace;">/etc/ld.so.conf</span> in the search order, but you may need to re-run <span style="font-family:courier new,courier,monospace;">/opt/atX.X/sbin/ldconfig</span> in order populate <span style="font-family:courier new,courier,monospace;">/opt/atX.X/etc/ld.so.cache</span> with the specialized search paths you have added to <span style="font-family:courier new,courier,monospace;">/etc/ld.so.conf</span> after an Advance Toolchain installation.</p>
 
-<p>If you are running <span style="font-family:courier new,courier,monospace;">ldd</span> against your binary and it is showing that some libraries are not found, you may need to re-run <span style="font-family:courier new,courier,monospace;">/opt/atX.X/sbin/ldconfig</span> to fix that.</p>
+<p>If you are running <span style="font-family:courier new,courier,monospace;">ldd</span> against your binary and it is showing that some libraries are not found, you may need to re-run <span style="font-family:courier new,courier,monospace;">/opt/atX.X/sbin/ldconfig</span> to fix that.Although, Advance Toolchain has a daemon (atxx-x-cachemanager.service) that monitors the system <span style="font-family:courier new,courier,monospace;">ld.so.cache</span> and updates <span style="font-family:courier new,courier,monospace;">/opt/atX.X/etc/ld.so.cache</span> when needed.</p>
 
 <p>The environment variable LD_LIBRARY_PATH is a colon-separated set of directories where libraries should be searched first before the standard set of directories. This list is used in preference to any runtime or default system linker path.</p>
 <p>We do not recomend the use of LD_LIBRARY_PATH, you can usually rely on the list compiled in path, but if you have to use it (e.g. your build system uses LD_LIBRARY_PATH or has it as part of a wrapper) be sure that a system directory <b>never appears before</b> the Advance Toolchain directory.</p>
@@ -880,7 +896,7 @@ to change things such as structure padding and member placement to minimize fals
 
 <p>It should be noted that TLE may not benefit all applications, and the benefits depend largely on how supported mutexes are used. In essence, TLE lets the hardware track any data races which occur while executing a critical section. POWER8 transactional resources are shared among hardware threads per core, thus enabling more threads per core may result in lower performance depending on how much memory is touched within a critical section. TLE is not recommended for applications which make system calls inside the critical section as the kernel does not support system calls from inside a memory transaction.</p>
 
-<p>Advance Toolchain 9.0 and 10.0 has support for Transactional Lock Elision (TLE) on glibc (since Advance Toolchain 9.0-3). TLE is disabled by default, a script to enable it is provided as /opt/atX.X/scripts/tle_on.sh. Note, that the internals of how the script work are subject to change at any time.</p>
+<p>Advance Toolchain 9.0 and above has support for Transactional Lock Elision (TLE) on glibc (since Advance Toolchain 9.0-3). TLE is disabled by default, a script to enable it is provided as /opt/atX.X/scripts/tle_on.sh. Note, that the internals of how the script work are subject to change at any time.</p>
 
 <p>Below is a sample program which demonstrates how to use the tle_on.sh script, and how to use it:</p>
 <blockquote style="margin-left:40px">
