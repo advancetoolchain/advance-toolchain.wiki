@@ -629,7 +629,7 @@ sudo apt-get install advance-toolchain-atX.X-cross-ppc64
 
 <p>The cross compiler provides a way to compile programs for POWER using a x86 (i386) or x86-64 (amd64) machine, helping teams to start developing for POWER without having access to a server in the early development phase.  However it does not completely remove the requirement of a POWER server to run a complete test in a proper environment.</p>
 
-<p>For more information about using the cross compiler, visit <a href="../Building-with-Advance-Toolchain-cross-compiler" page="Building with Advance Toolchain cross compiler">Building with Advance Toolchain cross compiler</a> documentation.</p>
+<p>For more information about using the cross compiler, visit <a href="Building-with-Advance-Toolchain-cross-compiler" page="Building with Advance Toolchain cross compiler">Building with Advance Toolchain cross compiler</a> documentation.</p>
 
 <br>
 <h1><a name="usage">Usage</a></h1>
