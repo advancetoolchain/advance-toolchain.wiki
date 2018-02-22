@@ -1174,6 +1174,7 @@ cp /etc/localtime /opt/atX.X/etc/localtime
 <h1><a name="limitations">Advance Toolchain Limitations and Known Issues</a></h1>
 
 <ul>
+  <li>The cross package upgrade from 9.0-4, 10.0-5, 11.0-1 or older versions to a newer release need to be forced.</li>
   <li>The upgrade from 9.0-0 to a newer release need to be forced. The problem was fixed in 9.0-1 and does not affect that, nor newer releases.</li>
   <li><span style="font-family:courier new,courier,monospace;">oprofile</span>'s <span style="font-family:courier new,courier,monospace;">operf</span> tool running on <b>SLES 11</b>: if running <span style="font-family:courier new,courier,monospace;">operf</span> as the <b>root</b> user, only <span style="font-family:courier new,courier,monospace;">--system-wide</span> or <span style="font-family:courier new,courier,monospace;">--pid</span> modes are supported. This is a permanent restriction.</li>
 <li><span style="font-family:courier new,courier,monospace;">gcc</span> no longer has support for Graphite loop optimizations starting on Advance Toolchain 6.0-0.</li>
